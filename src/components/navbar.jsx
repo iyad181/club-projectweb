@@ -6,12 +6,10 @@ export default function Navbar() {
     <header className="bg-white shadow">
       <div className="max-w-5xl mx-auto flex flex-col md:flex-row items-center py-4 px-6">
 
-        {/* Logo */}
         <div className="flex items-center md:mr-auto">
           <img src={logo} alt="Club Logo" className="h-16 w-auto" />
         </div>
-
-        {/* Links */}
+        
         <nav className="flex flex-col md:flex-row items-start gap-4 md:gap-10 mt-4 md:mt-0 text-gray-700">
 
           <NavLink to="/" className="hover:text-indigo-600 transition">
